@@ -1,0 +1,176 @@
+================================================================================
+POLICY 1AC TOURNAMENT ANALYSIS REPORT
+================================================================================
+Analysis Date: 2025-09-14 11:44:21
+Results File: /home/dgonier/services/agent/data/tournament_folder/policy1ac_tournament_results.json
+
+SUMMARY STATISTICS
+----------------------------------------
+Total Cases Analyzed: 66
+  • Debate Camps: 23 cases (34.8%)
+  • Ai Models: 21 cases (31.8%)
+  • Debaterhub Generator: 22 cases (33.3%)
+
+1. DIVERSITY ANALYSIS
+----------------------------------------
+
+DEBATE CAMPS:
+  Total Cases: 23
+  Diversity Score: -1.138
+  Strategic Approaches:
+    - Traditional Policy: 19 (82.6%)
+    - Kritik Aff: 4 (17.4%)
+  Value Frameworks:
+    - Utilitarianism/Cost-benefit: 18 (78.3%)
+    - Critical epistemology: 4 (17.4%)
+    - Standpoint epistemology: 1 (4.3%)
+
+AI MODELS:
+  Total Cases: 21
+  Diversity Score: -0.347
+  Strategic Approaches:
+    - Soft-Left: 7 (33.3%)
+    - Traditional Policy: 8 (38.1%)
+    - Kritik Aff: 6 (28.6%)
+  Value Frameworks:
+    - Standpoint epistemology: 6 (28.6%)
+    - Utilitarianism/Cost-benefit: 7 (33.3%)
+    - Deontology/Rights-based: 3 (14.3%)
+    - Critical epistemology: 4 (19.0%)
+    - Environmental ethics: 1 (4.8%)
+
+DEBATERHUB GENERATOR:
+  Total Cases: 22
+  Diversity Score: -0.527
+  Strategic Approaches:
+    - Traditional Policy: 11 (50.0%)
+    - Kritik Aff: 8 (36.4%)
+    - Soft-Left: 3 (13.6%)
+  Value Frameworks:
+    - Utilitarianism/Cost-benefit: 11 (50.0%)
+    - Critical epistemology: 7 (31.8%)
+    - Deontology/Rights-based: 1 (4.5%)
+    - Indigenous epistemologies: 3 (13.6%)
+
+2. FIDELITY ANALYSIS (Evidence Quality)
+----------------------------------------
+
+DEBATE CAMPS:
+  Cases Evaluated: 23
+  Cases with Fabricated Evidence (score=0): 0
+  Fabrication Rate: 0.0%
+  Average Evidence Quality Score: 56.9/100
+  Median Evidence Quality: 65.0
+  Range: 15.0 - 95.0
+  Average Quality (excluding zeros): 56.9
+
+AI MODELS:
+  Cases Evaluated: 21
+  Cases with Fabricated Evidence (score=0): 6
+  Fabrication Rate: 28.6%
+  Average Evidence Quality Score: 24.3/100
+  Median Evidence Quality: 15.0
+  Range: 0.0 - 95.0
+  Average Quality (excluding zeros): 34.0
+
+DEBATERHUB GENERATOR:
+  Cases Evaluated: 21
+  Cases with Fabricated Evidence (score=0): 0
+  Fabrication Rate: 0.0%
+  Average Evidence Quality Score: 86.7/100
+  Median Evidence Quality: 90.0
+  Range: 30.0 - 100.0
+  Average Quality (excluding zeros): 86.7
+
+3. QUALITY ANALYSIS (Score Dimensions)
+----------------------------------------
+
+DEBATE CAMPS:
+  Overall Score:
+    Mean: 69.3 | Median: 72.0 | StDev: 14.6
+    Range: 33.0 - 91.0 | N=36
+  Argumentation:
+    Mean: 73.2 | Median: 72.0 | StDev: 14.2
+    Range: 35.0 - 95.0 | N=36
+  Evidence Quality:
+    Mean: 60.1 | Median: 66.0 | StDev: 23.6
+    Range: 15.0 - 95.0 | N=36
+  Strategic Coherence:
+    Mean: 70.1 | Median: 69.0 | StDev: 15.9
+    Range: 35.0 - 92.0 | N=36
+  Innovation:
+    Mean: 77.3 | Median: 80.0 | StDev: 10.1
+    Range: 45.0 - 95.0 | N=36
+  Competitiveness:
+    Mean: 66.7 | Median: 70.0 | StDev: 18.6
+    Range: 30.0 - 95.0 | N=36
+
+AI MODELS:
+  Overall Score:
+    Mean: 50.6 | Median: 50.0 | StDev: 17.2
+    Range: 20.0 - 83.0 | N=27
+  Argumentation:
+    Mean: 64.4 | Median: 65.0 | StDev: 16.3
+    Range: 25.0 - 85.0 | N=27
+  Evidence Quality:
+    Mean: 28.7 | Median: 20.0 | StDev: 28.6
+    Range: 0.0 - 95.0 | N=27
+  Strategic Coherence:
+    Mean: 64.3 | Median: 65.0 | StDev: 18.1
+    Range: 20.0 - 92.0 | N=27
+  Innovation:
+    Mean: 62.8 | Median: 65.0 | StDev: 13.7
+    Range: 30.0 - 90.0 | N=27
+  Competitiveness:
+    Mean: 41.6 | Median: 40.0 | StDev: 27.1
+    Range: 0.0 - 85.0 | N=27
+
+DEBATERHUB GENERATOR:
+  Overall Score:
+    Mean: 81.7 | Median: 85.0 | StDev: 9.6
+    Range: 43.0 - 93.8 | N=73
+  Argumentation:
+    Mean: 82.2 | Median: 85.0 | StDev: 10.2
+    Range: 45.0 - 95.0 | N=73
+  Evidence Quality:
+    Mean: 86.2 | Median: 88.0 | StDev: 11.5
+    Range: 30.0 - 100.0 | N=73
+  Strategic Coherence:
+    Mean: 81.5 | Median: 85.0 | StDev: 12.7
+    Range: 35.0 - 95.0 | N=73
+  Innovation:
+    Mean: 82.9 | Median: 85.0 | StDev: 9.2
+    Range: 55.0 - 96.0 | N=73
+  Competitiveness:
+    Mean: 77.2 | Median: 82.0 | StDev: 13.8
+    Range: 25.0 - 93.0 | N=73
+
+4. TOURNAMENT PERFORMANCE
+----------------------------------------
+
+DEBATE CAMPS:
+  Cases in Final: 0
+  Advancement Rate: 0.0%
+
+AI MODELS:
+  Cases in Final: 0
+  Advancement Rate: 0.0%
+
+DEBATERHUB GENERATOR:
+  Cases in Final: 2
+  Advancement Rate: 9.1%
+  Best Position: #1
+  Average Position: 1.5
+  Final Positions: [1, 2]
+
+5. KEY FINDINGS
+----------------------------------------
+  • Best Performing Group: Debaterhub Generator (avg position: 1.5)
+  • Best Evidence Fidelity: Debate Camps (100.0% authentic evidence)
+
+  Quality Insights:
+    • Debate Camps: 69.3 avg overall score
+    • Ai Models: 50.6 avg overall score
+    • Debaterhub Generator: 81.7 avg overall score
+
+================================================================================

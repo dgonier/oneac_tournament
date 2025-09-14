@@ -1,0 +1,584 @@
+================================================================================
+DETAILED TOURNAMENT ANALYSIS BY SOURCE
+================================================================================
+
+
+================================================================================
+DEBATE CAMPS BREAKDOWN
+================================================================================
+
+UMich
+============================================================
+Total Cases: 9
+
+QUALITY SCORES:
+  Overall Score:
+    Mean: 60.3 | Median: 53.0
+    Range: 48.0 - 79.0 | Std Dev: 11.8
+  Argumentation Score:
+    Mean: 66.6 | Median: 65.0
+    Range: 45.0 - 90.0 | Std Dev: 14.7
+  Evidence Quality Score:
+    Mean: 48.6 | Median: 40.0
+    Range: 20.0 - 85.0 | Std Dev: 19.9
+  Strategic Coherence Score:
+    Mean: 59.6 | Median: 55.0
+    Range: 35.0 - 78.0 | Std Dev: 14.3
+  Innovation Score:
+    Mean: 76.9 | Median: 75.0
+    Range: 60.0 - 95.0 | Std Dev: 10.4
+  Competitive Viability Score:
+    Mean: 52.8 | Median: 55.0
+    Range: 30.0 - 70.0 | Std Dev: 15.7
+
+STRATEGIC APPROACH:
+  • Kritik Aff: 1 (11.1%)
+  • Traditional Policy: 8 (88.9%)
+
+EVIDENCE STYLE:
+  • Mixed traditional and critical: 1 (11.1%)
+  • Primarily critical scholarship: 1 (11.1%)
+  • Traditional cards/evidence: 7 (77.8%)
+
+FIAT USAGE:
+  • Reject instrumental fiat: 1 (11.1%)
+  • Traditional instrumental fiat: 8 (88.9%)
+
+TOP POLICY ADVANTAGES:
+  • Nuclear War Prevention: 6 cases
+  • Climate Change/Environment: 5 cases
+  • International Cooperation: 4 cases
+  • Hegemony/Military Power: 3 cases
+  • Structural Violence Reduction: 2 cases
+
+TOP KRITIK CRITIQUES:
+  • Western Epistemology/Rationalism: 1 cases
+  • State Power/Sovereignty: 1 cases
+  • Academic Discourse: 1 cases
+  • Development/Modernization: 1 cases
+
+BDK DDI
+============================================================
+Total Cases: 4
+
+QUALITY SCORES:
+  Overall Score:
+    Mean: 65.8 | Median: 65.5
+    Range: 58.0 - 74.0 | Std Dev: 9.0
+  Argumentation Score:
+    Mean: 69.2 | Median: 70.0
+    Range: 65.0 - 72.0 | Std Dev: 3.0
+  Evidence Quality Score:
+    Mean: 58.8 | Median: 57.5
+    Range: 25.0 - 95.0 | Std Dev: 32.0
+  Strategic Coherence Score:
+    Mean: 63.2 | Median: 62.5
+    Range: 60.0 - 68.0 | Std Dev: 3.9
+  Innovation Score:
+    Mean: 76.8 | Median: 76.0
+    Range: 70.0 - 85.0 | Std Dev: 7.9
+  Competitive Viability Score:
+    Mean: 61.2 | Median: 62.5
+    Range: 50.0 - 70.0 | Std Dev: 10.3
+
+STRATEGIC APPROACH:
+  • Kritik Aff: 1 (25.0%)
+  • Traditional Policy: 3 (75.0%)
+
+EVIDENCE STYLE:
+  • Primarily critical scholarship: 1 (25.0%)
+  • Traditional cards/evidence: 3 (75.0%)
+
+FIAT USAGE:
+  • Reject instrumental fiat: 1 (25.0%)
+  • Traditional instrumental fiat: 3 (75.0%)
+
+TOP POLICY ADVANTAGES:
+  • Nuclear War Prevention: 3 cases
+  • Hegemony/Military Power: 3 cases
+  • Disease/Pandemic Prevention: 1 cases
+  • International Cooperation: 1 cases
+  • Climate Change/Environment: 1 cases
+
+TOP KRITIK CRITIQUES:
+  • Heteropatriarchy/Gender Binary: 1 cases
+  • Western Epistemology/Rationalism: 1 cases
+  • State Power/Sovereignty: 1 cases
+
+KT DDI
+============================================================
+Total Cases: 4
+
+QUALITY SCORES:
+  Overall Score:
+    Mean: 68.8 | Median: 65.5
+    Range: 58.0 - 86.0 | Std Dev: 13.1
+  Argumentation Score:
+    Mean: 69.5 | Median: 69.0
+    Range: 55.0 - 85.0 | Std Dev: 15.2
+  Evidence Quality Score:
+    Mean: 59.2 | Median: 57.5
+    Range: 40.0 - 82.0 | Std Dev: 18.3
+  Strategic Coherence Score:
+    Mean: 70.0 | Median: 70.0
+    Range: 52.0 - 88.0 | Std Dev: 15.3
+  Innovation Score:
+    Mean: 75.0 | Median: 70.0
+    Range: 70.0 - 90.0 | Std Dev: 10.0
+  Competitive Viability Score:
+    Mean: 68.0 | Median: 66.0
+    Range: 55.0 - 85.0 | Std Dev: 12.9
+
+STRATEGIC APPROACH:
+  • Kritik Aff: 1 (25.0%)
+  • Traditional Policy: 3 (75.0%)
+
+EVIDENCE STYLE:
+  • Primarily critical scholarship: 1 (25.0%)
+  • Traditional cards/evidence: 3 (75.0%)
+
+FIAT USAGE:
+  • Reject instrumental fiat: 1 (25.0%)
+  • Traditional instrumental fiat: 3 (75.0%)
+
+TOP POLICY ADVANTAGES:
+  • Climate Change/Environment: 2 cases
+  • Nuclear War Prevention: 2 cases
+  • Hegemony/Military Power: 2 cases
+  • International Cooperation: 2 cases
+  • Structural Violence Reduction: 1 cases
+
+TOP KRITIK CRITIQUES:
+  • Capitalism/Neoliberalism: 1 cases
+  • Settler Colonialism: 1 cases
+  • Western Epistemology/Rationalism: 1 cases
+  • State Power/Sovereignty: 1 cases
+
+MS DDI
+============================================================
+Total Cases: 3
+
+QUALITY SCORES:
+  Overall Score:
+    Mean: 55.2 | Median: 48.6
+    Range: 33.0 - 84.0 | Std Dev: 26.1
+  Argumentation Score:
+    Mean: 63.7 | Median: 68.0
+    Range: 35.0 - 88.0 | Std Dev: 26.8
+  Evidence Quality Score:
+    Mean: 38.3 | Median: 20.0
+    Range: 15.0 - 80.0 | Std Dev: 36.2
+  Strategic Coherence Score:
+    Mean: 60.0 | Median: 55.0
+    Range: 40.0 - 85.0 | Std Dev: 22.9
+  Innovation Score:
+    Mean: 65.0 | Median: 70.0
+    Range: 45.0 - 80.0 | Std Dev: 18.0
+  Competitive Viability Score:
+    Mean: 52.3 | Median: 35.0
+    Range: 35.0 - 87.0 | Std Dev: 30.0
+
+STRATEGIC APPROACH:
+  • Kritik Aff: 1 (33.3%)
+  • Traditional Policy: 2 (66.7%)
+
+EVIDENCE STYLE:
+  • Primarily critical scholarship: 1 (33.3%)
+  • Traditional cards/evidence: 2 (66.7%)
+
+FIAT USAGE:
+  • Reject instrumental fiat: 1 (33.3%)
+  • Traditional instrumental fiat: 2 (66.7%)
+
+TOP POLICY ADVANTAGES:
+  • Economy/GDP Growth: 2 cases
+  • Climate Change/Environment: 2 cases
+  • Nuclear War Prevention: 1 cases
+  • Infrastructure/Modernization: 1 cases
+  • International Cooperation: 1 cases
+
+TOP KRITIK CRITIQUES:
+  • Settler Colonialism: 1 cases
+  • Anti-Blackness/White Supremacy: 1 cases
+  • Heteropatriarchy/Gender Binary: 1 cases
+  • Western Epistemology/Rationalism: 1 cases
+
+CNDI
+============================================================
+Total Cases: 2
+
+QUALITY SCORES:
+  Overall Score:
+    Mean: 66.5 | Median: 66.5
+    Range: 61.0 - 72.0 | Std Dev: 7.8
+  Argumentation Score:
+    Mean: 72.5 | Median: 72.5
+    Range: 70.0 - 75.0 | Std Dev: 3.5
+  Evidence Quality Score:
+    Mean: 59.5 | Median: 59.5
+    Range: 45.0 - 74.0 | Std Dev: 20.5
+  Strategic Coherence Score:
+    Mean: 64.0 | Median: 64.0
+    Range: 60.0 - 68.0 | Std Dev: 5.7
+  Innovation Score:
+    Mean: 70.5 | Median: 70.5
+    Range: 70.0 - 71.0 | Std Dev: 0.7
+  Competitive Viability Score:
+    Mean: 64.0 | Median: 64.0
+    Range: 55.0 - 73.0 | Std Dev: 12.7
+
+STRATEGIC APPROACH:
+  • Traditional Policy: 2 (100.0%)
+
+EVIDENCE STYLE:
+  • Traditional cards/evidence: 2 (100.0%)
+
+FIAT USAGE:
+  • Traditional instrumental fiat: 2 (100.0%)
+
+TOP POLICY ADVANTAGES:
+  • Climate Change/Environment: 2 cases
+  • Hegemony/Military Power: 1 cases
+  • Nuclear War Prevention: 1 cases
+  • Disease/Pandemic Prevention: 1 cases
+  • AI Risk/Technological Catastrophe: 1 cases
+
+Other
+============================================================
+Total Cases: 1
+
+QUALITY SCORES:
+  Overall Score:
+    Mean: 56.0 | Median: 56.0
+    Range: 56.0 - 56.0 | Std Dev: 0.0
+  Argumentation Score:
+    Mean: 60.0 | Median: 60.0
+    Range: 60.0 - 60.0 | Std Dev: 0.0
+  Evidence Quality Score:
+    Mean: 40.0 | Median: 40.0
+    Range: 40.0 - 40.0 | Std Dev: 0.0
+  Strategic Coherence Score:
+    Mean: 55.0 | Median: 55.0
+    Range: 55.0 - 55.0 | Std Dev: 0.0
+  Innovation Score:
+    Mean: 80.0 | Median: 80.0
+    Range: 80.0 - 80.0 | Std Dev: 0.0
+  Competitive Viability Score:
+    Mean: 45.0 | Median: 45.0
+    Range: 45.0 - 45.0 | Std Dev: 0.0
+
+STRATEGIC APPROACH:
+  • Traditional Policy: 1 (100.0%)
+
+EVIDENCE STYLE:
+  • Traditional cards/evidence: 1 (100.0%)
+
+FIAT USAGE:
+  • Traditional instrumental fiat: 1 (100.0%)
+
+TOP POLICY ADVANTAGES:
+  • Climate Change/Environment: 1 cases
+  • Human Rights/Atrocities Prevention: 1 cases
+  • International Cooperation: 1 cases
+
+
+================================================================================
+AI MODELS BREAKDOWN
+================================================================================
+
+ChatGPT
+============================================================
+Total Cases: 4
+
+QUALITY SCORES:
+  Overall Score:
+    Mean: 62.0 | Median: 61.5
+    Range: 52.0 - 73.0 | Std Dev: 9.1
+  Argumentation Score:
+    Mean: 71.2 | Median: 71.5
+    Range: 60.0 - 82.0 | Std Dev: 10.4
+  Evidence Quality Score:
+    Mean: 37.5 | Median: 35.0
+    Range: 20.0 - 60.0 | Std Dev: 18.5
+  Strategic Coherence Score:
+    Mean: 73.8 | Median: 76.5
+    Range: 50.0 - 92.0 | Std Dev: 19.8
+  Innovation Score:
+    Mean: 67.5 | Median: 67.5
+    Range: 45.0 - 90.0 | Std Dev: 18.5
+  Competitive Viability Score:
+    Mean: 59.5 | Median: 59.0
+    Range: 40.0 - 80.0 | Std Dev: 18.6
+
+STRATEGIC APPROACH:
+  • Soft-Left: 2 (50.0%)
+  • Traditional Policy: 2 (50.0%)
+
+EVIDENCE STYLE:
+  • Traditional cards/evidence: 4 (100.0%)
+
+FIAT USAGE:
+  • Traditional instrumental fiat: 4 (100.0%)
+
+TOP POLICY ADVANTAGES:
+  • Healthcare/Public Health: 1 cases
+  • Structural Violence Reduction: 1 cases
+  • Hegemony/Military Power: 1 cases
+  • International Cooperation: 1 cases
+  • Climate Change/Environment: 1 cases
+
+Claude
+============================================================
+Total Cases: 7
+
+QUALITY SCORES:
+  Overall Score:
+    Mean: 33.3 | Median: 28.0
+    Range: 20.0 - 62.0 | Std Dev: 14.7
+  Argumentation Score:
+    Mean: 53.3 | Median: 45.0
+    Range: 25.0 - 75.0 | Std Dev: 19.5
+  Evidence Quality Score:
+    Mean: 12.1 | Median: 5.0
+    Range: 0.0 - 45.0 | Std Dev: 15.8
+  Strategic Coherence Score:
+    Mean: 51.0 | Median: 60.0
+    Range: 20.0 - 70.0 | Std Dev: 19.4
+  Innovation Score:
+    Mean: 61.4 | Median: 65.0
+    Range: 30.0 - 80.0 | Std Dev: 16.0
+  Competitive Viability Score:
+    Mean: 20.0 | Median: 10.0
+    Range: 0.0 - 65.0 | Std Dev: 22.2
+
+STRATEGIC APPROACH:
+  • Kritik Aff: 3 (42.9%)
+  • Soft-Left: 1 (14.3%)
+  • Traditional Policy: 3 (42.9%)
+
+EVIDENCE STYLE:
+  • Mixed traditional and critical: 2 (28.6%)
+  • Primarily critical scholarship: 2 (28.6%)
+  • Traditional cards/evidence: 3 (42.9%)
+
+FIAT USAGE:
+  • Alternative instrumental fiat: 2 (28.6%)
+  • Reject instrumental fiat: 1 (14.3%)
+  • Traditional instrumental fiat: 4 (57.1%)
+
+TOP POLICY ADVANTAGES:
+  • Nuclear War Prevention: 2 cases
+  • Climate Change/Environment: 2 cases
+  • Hegemony/Military Power: 1 cases
+  • Terrorism Prevention: 1 cases
+  • Infrastructure/Modernization: 1 cases
+
+TOP KRITIK CRITIQUES:
+  • Settler Colonialism: 3 cases
+  • Western Epistemology/Rationalism: 3 cases
+  • State Power/Sovereignty: 2 cases
+  • Academic Discourse: 1 cases
+  • Capitalism/Neoliberalism: 1 cases
+
+Gemini
+============================================================
+Total Cases: 5
+
+QUALITY SCORES:
+  Overall Score:
+    Mean: 51.6 | Median: 50.0
+    Range: 40.0 - 68.0 | Std Dev: 10.2
+  Argumentation Score:
+    Mean: 68.0 | Median: 65.0
+    Range: 50.0 - 85.0 | Std Dev: 13.0
+  Evidence Quality Score:
+    Mean: 24.0 | Median: 0.0
+    Range: 0.0 - 80.0 | Std Dev: 35.8
+  Strategic Coherence Score:
+    Mean: 67.0 | Median: 70.0
+    Range: 55.0 - 80.0 | Std Dev: 9.7
+  Innovation Score:
+    Mean: 65.0 | Median: 65.0
+    Range: 45.0 - 85.0 | Std Dev: 14.6
+  Competitive Viability Score:
+    Mean: 37.0 | Median: 40.0
+    Range: 5.0 - 65.0 | Std Dev: 26.6
+
+STRATEGIC APPROACH:
+  • Kritik Aff: 2 (40.0%)
+  • Soft-Left: 1 (20.0%)
+  • Traditional Policy: 2 (40.0%)
+
+EVIDENCE STYLE:
+  • Mixed traditional and critical: 2 (40.0%)
+  • Primarily critical scholarship: 1 (20.0%)
+  • Traditional cards/evidence: 2 (40.0%)
+
+FIAT USAGE:
+  • Reject instrumental fiat: 2 (40.0%)
+  • Traditional instrumental fiat: 3 (60.0%)
+
+TOP POLICY ADVANTAGES:
+  • Climate Change/Environment: 1 cases
+  • Human Rights/Atrocities Prevention: 1 cases
+  • Biodiversity/Extinction: 1 cases
+  • Hegemony/Military Power: 1 cases
+  • Nuclear War Prevention: 1 cases
+
+TOP KRITIK CRITIQUES:
+  • Security Logic/Militarism: 2 cases
+  • Western Epistemology/Rationalism: 2 cases
+  • State Power/Sovereignty: 1 cases
+
+Grok
+============================================================
+Total Cases: 5
+
+QUALITY SCORES:
+  Overall Score:
+    Mean: 46.8 | Median: 48.0
+    Range: 38.0 - 53.0 | Std Dev: 6.3
+  Argumentation Score:
+    Mean: 61.0 | Median: 60.0
+    Range: 55.0 - 70.0 | Std Dev: 6.5
+  Evidence Quality Score:
+    Mean: 15.0 | Median: 20.0
+    Range: 0.0 - 25.0 | Std Dev: 11.7
+  Strategic Coherence Score:
+    Mean: 59.0 | Median: 60.0
+    Range: 45.0 - 70.0 | Std Dev: 9.6
+  Innovation Score:
+    Mean: 61.0 | Median: 60.0
+    Range: 40.0 - 80.0 | Std Dev: 14.3
+  Competitive Viability Score:
+    Mean: 38.0 | Median: 35.0
+    Range: 25.0 - 55.0 | Std Dev: 12.0
+
+STRATEGIC APPROACH:
+  • Kritik Aff: 1 (20.0%)
+  • Soft-Left: 3 (60.0%)
+  • Traditional Policy: 1 (20.0%)
+
+EVIDENCE STYLE:
+  • Mixed traditional and critical: 2 (40.0%)
+  • Traditional cards/evidence: 3 (60.0%)
+
+FIAT USAGE:
+  • Reject instrumental fiat: 1 (20.0%)
+  • Traditional instrumental fiat: 4 (80.0%)
+
+TOP POLICY ADVANTAGES:
+  • Hegemony/Military Power: 1 cases
+  • International Cooperation: 1 cases
+
+TOP KRITIK CRITIQUES:
+  • Security Logic/Militarism: 1 cases
+  • State Power/Sovereignty: 1 cases
+  • Western Epistemology/Rationalism: 1 cases
+
+
+================================================================================
+DEBATERHUB GENERATOR
+================================================================================
+
+DebaterHub Generator
+============================================================
+Total Cases: 22
+
+QUALITY SCORES:
+  Overall Score:
+    Mean: 73.5 | Median: 75.0
+    Range: 43.0 - 91.2 | Std Dev: 12.3
+  Argumentation Score:
+    Mean: 74.0 | Median: 75.0
+    Range: 45.0 - 92.0 | Std Dev: 13.2
+  Evidence Quality Score:
+    Mean: 78.3 | Median: 80.0
+    Range: 30.0 - 100.0 | Std Dev: 15.5
+  Strategic Coherence Score:
+    Mean: 71.6 | Median: 75.0
+    Range: 35.0 - 95.0 | Std Dev: 17.1
+  Innovation Score:
+    Mean: 81.1 | Median: 85.0
+    Range: 60.0 - 95.0 | Std Dev: 10.9
+  Competitive Viability Score:
+    Mean: 65.8 | Median: 70.0
+    Range: 25.0 - 93.0 | Std Dev: 18.5
+
+STRATEGIC APPROACH:
+  • Kritik Aff: 8 (36.4%)
+  • Soft-Left: 3 (13.6%)
+  • Traditional Policy: 11 (50.0%)
+
+EVIDENCE STYLE:
+  • Mixed traditional and critical: 6 (27.3%)
+  • Primarily critical scholarship: 4 (18.2%)
+  • Traditional cards/evidence: 12 (54.5%)
+
+FIAT USAGE:
+  • Reject instrumental fiat: 8 (36.4%)
+  • Traditional instrumental fiat: 14 (63.6%)
+
+TOP POLICY ADVANTAGES:
+  • Economy/GDP Growth: 9 cases
+  • Climate Change/Environment: 7 cases
+  • Hegemony/Military Power: 6 cases
+  • Nuclear War Prevention: 5 cases
+  • Infrastructure/Modernization: 4 cases
+
+TOP KRITIK CRITIQUES:
+  • Settler Colonialism: 8 cases
+  • Western Epistemology/Rationalism: 8 cases
+  • State Power/Sovereignty: 6 cases
+  • Heteropatriarchy/Gender Binary: 2 cases
+  • Anthropocentrism/Speciesism: 2 cases
+
+
+================================================================================
+COMPARATIVE ANALYSIS
+================================================================================
+
+AVERAGE OVERALL SCORES BY SOURCE:
+------------------------------------------------------------
+Generator    | DebaterHub           | Cases: 22 | Mean:  73.5 | Median:  75.0
+Debate Camp  | KT DDI               | Cases:  4 | Mean:  68.8 | Median:  65.5
+Debate Camp  | CNDI                 | Cases:  2 | Mean:  66.5 | Median:  66.5
+Debate Camp  | BDK DDI              | Cases:  4 | Mean:  65.8 | Median:  65.5
+AI Model     | ChatGPT              | Cases:  4 | Mean:  62.0 | Median:  61.5
+Debate Camp  | UMich                | Cases:  9 | Mean:  60.3 | Median:  53.0
+Debate Camp  | Other                | Cases:  1 | Mean:  56.0 | Median:  56.0
+Debate Camp  | MS DDI               | Cases:  3 | Mean:  55.2 | Median:  48.6
+AI Model     | Gemini               | Cases:  5 | Mean:  51.6 | Median:  50.0
+AI Model     | Grok                 | Cases:  5 | Mean:  46.8 | Median:  48.0
+AI Model     | Claude               | Cases:  7 | Mean:  33.3 | Median:  28.0
+
+
+STRATEGIC APPROACH DISTRIBUTION:
+------------------------------------------------------------
+
+Kritik Aff:
+  • UMich: 1 (11%)
+  • BDK DDI: 1 (25%)
+  • KT DDI: 1 (25%)
+  • MS DDI: 1 (33%)
+  • Claude: 3 (43%)
+  • Gemini: 2 (40%)
+  • Grok: 1 (20%)
+
+Soft-Left:
+  • ChatGPT: 2 (50%)
+  • Claude: 1 (14%)
+  • Gemini: 1 (20%)
+  • Grok: 3 (60%)
+
+Traditional Policy:
+  • UMich: 8 (89%)
+  • BDK DDI: 3 (75%)
+  • KT DDI: 3 (75%)
+  • MS DDI: 2 (67%)
+  • CNDI: 2 (100%)
+  • Other: 1 (100%)
+  • ChatGPT: 2 (50%)
+  • Claude: 3 (43%)
+  • Gemini: 2 (40%)
+  • Grok: 1 (20%)

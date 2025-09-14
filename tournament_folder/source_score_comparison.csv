@@ -1,0 +1,12 @@
+Category,Source,Cases,Mean Score,Median Score
+Generator,DebaterHub,22,73.47857142857143,75.0
+Debate Camp,KT DDI,4,68.75,65.5
+Debate Camp,CNDI,2,66.5,66.5
+Debate Camp,BDK DDI,4,65.75,65.5
+AI Model,ChatGPT,4,62.0,61.5
+Debate Camp,UMich,9,60.333333333333336,53.0
+Debate Camp,Other,1,56.0,56.0
+Debate Camp,MS DDI,3,55.2,48.6
+AI Model,Gemini,5,51.6,50.0
+AI Model,Grok,5,46.8,48.0
+AI Model,Claude,7,33.285714285714285,28.0

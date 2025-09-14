@@ -1,0 +1,67 @@
+category,filename,tournament_id,strategic_approach,value_framework,final_rank,elimination_round,evidence_validation_rate,evidence_count,overall_score,argumentation_score,evidence_quality_score,strategic_coherence_score,innovation_score,competitive_viability_score
+debate_camps,Aff - Arctic Geoengineering - UMich EM.docx,Case_002,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,79.0,90.0,67.0,75.0,95.0,70.0
+debate_camps,1AC - Arctic Microbes - BDK DDI25.docx,Case_003,Traditional Policy,Utilitarianism/Cost-benefit,,5.0,,0,73.0,72.0,75.0,68.0,82.0,70.0
+debate_camps,1AC - Missile Defense - BDK DDI25.docx,Case_006,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,74.0,70.0,95.0,65.0,70.0,70.0
+debate_camps,Aff - Domain Awareness - Umich Starter Packet.docx,Case_008,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,75.6,80.0,85.0,78.0,65.0,70.0
+debate_camps,1AC - Coproduction - KT DDI25.docx,Case_009,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,86.0,85.0,82.0,88.0,90.0,85.0
+debate_camps,Aff - Deep Sea Mining - Umich.docx,Case_010,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,65.2,72.0,45.0,70.0,82.0,68.0
+debate_camps,1AC - Feminism - BDK DDI25.docx,Case_011,Kritik Aff,Critical epistemology,,,,0,58.0,70.0,25.0,60.0,85.0,50.0
+debate_camps,Aff - Geoengineering pilot projects - UMich.docx,Case_012,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,52.0,45.0,40.0,55.0,80.0,40.0
+debate_camps,1AC - Red Deal - KT DDI25.docx,Case_014,Kritik Aff,Critical epistemology,,,,0,72.0,80.0,65.0,75.0,70.0,70.0
+debate_camps,1AC - Counter-Memory - MS DDI25.docx,Case_018,Kritik Aff,Critical epistemology,,,,0,48.6,68.0,15.0,55.0,70.0,35.0
+debate_camps,1AC - Auto - MS DDI25.docx,Case_025,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,33.0,35.0,20.0,40.0,45.0,35.0
+debate_camps,1AC - NOAA - MS DDI25.docx,Case_030,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,84.0,88.0,80.0,85.0,80.0,87.0
+debate_camps,Aff - Benefit Sharing - UMich.docx,Case_032,Traditional Policy,Standpoint epistemology,,,,0,52.0,45.0,40.0,35.0,85.0,55.0
+debate_camps,Aff - FNPPs - UMich.docx,Case_039,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,50.0,65.0,35.0,45.0,75.0,30.0
+debate_camps,1AC - Arctic Command - KT DDI25.docx,Case_043,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,59.0,58.0,40.0,65.0,70.0,62.0
+debate_camps,Aff - Icebreakers - CNDI 2025.docx,Case_044,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,72.0,70.0,74.0,68.0,71.0,73.0
+debate_camps,Aff - Baudrillard - UMich.docx,Case_046,Kritik Aff,Critical epistemology,,,,0,48.0,65.0,20.0,55.0,75.0,35.0
+debate_camps,1AC - ACITF - BDK DDI25.docx,Case_047,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,58.0,65.0,40.0,60.0,70.0,55.0
+debate_camps,Aff - Geothermal Energy - CNDI 2025.docx,Case_049,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,61.0,75.0,45.0,60.0,70.0,55.0
+debate_camps,Aff - DSM - UMich.docx,Case_051,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,68.2,72.0,65.0,68.0,75.0,62.0
+debate_camps,1AC - Ice Pact - KT DDI25.docx,Case_052,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,58.0,55.0,50.0,52.0,70.0,55.0
+debate_camps,1AC - Native Climate Adaptation.docx,Case_053,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,56.0,60.0,40.0,55.0,80.0,45.0
+debate_camps,Aff - Greenland Minerals - UMich.docx,Case_055,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,53.0,65.0,40.0,55.0,60.0,45.0
+ai_models,1AC - Indigenous-Led Climate Policy Grok.docx,Case_001,Soft-Left,Standpoint epistemology,,,,0,38.0,55.0,0.0,45.0,60.0,30.0
+ai_models,1AC - Indigenous Food Sovereignty - Gemini.docx,Case_005,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,68.0,65.0,80.0,70.0,60.0,65.0
+ai_models,1AC-Indigenous Rights in Arctic Development - Grok.docx,Case_007,Soft-Left,Deontology/Rights-based,,,,0,53.0,65.0,25.0,70.0,60.0,55.0
+ai_models,1AC-Arctic Mental Health-CGPT.docx,Case_016,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,58.0,65.0,60.0,50.0,45.0,48.0
+ai_models,1AC - Ethical Drones - CGPT.docx,Case_019,Soft-Left,Standpoint epistemology,,,,0,52.0,60.0,25.0,65.0,70.0,40.0
+ai_models,1AC - Domain Awareness - Gemini.docx,Case_021,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,50.0,75.0,0.0,70.0,65.0,40.0
+ai_models,1AC - IceBreakers-CGPT.docx,Case_022,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,65.0,78.0,20.0,92.0,65.0,70.0
+ai_models,1AC-Decolonial Environmentalism Grok.docx,Case_024,Soft-Left,Critical epistemology,,,,0,48.0,60.0,20.0,55.0,80.0,25.0
+ai_models,1AC - Arctic Securitization - Gemini(1).docx,Case_027,Kritik Aff,Critical epistemology,,,,0,52.0,50.0,40.0,55.0,45.0,60.0
+ai_models,1AC-Arctic Degrowth-CGPT.docx,Case_028,Soft-Left,Environmental ethics,,,,0,73.0,82.0,45.0,88.0,90.0,80.0
+ai_models,1AC-Arctic Community Security - Claude Research.docx,Case_031,Soft-Left,Standpoint epistemology,,,,0,62.0,68.0,45.0,62.0,70.0,65.0
+ai_models,1AC - Arctic Food Sovereignty - Gemini.docx,Case_034,Soft-Left,Deontology/Rights-based,,,,0,48.0,85.0,0.0,80.0,85.0,15.0
+ai_models,1AC- Arctic Domain Awareness Constellation Program - Claude Research.docx,Case_036,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,44.0,45.0,15.0,60.0,70.0,30.0
+ai_models,1AC-Arctic Defense Modernization - Claude Research.docx,Case_040,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,26.0,75.0,5.0,70.0,60.0,10.0
+ai_models,1AC- Decolonizing Arctic Science Claude Research.docx,Case_050,Kritik Aff,Standpoint epistemology,,,,0,25.0,75.0,0.0,70.0,80.0,0.0
+ai_models,1AC-Security Epistemology - Grok.docx,Case_056,Kritik Aff,Critical epistemology,,,,0,52.0,55.0,25.0,60.0,65.0,45.0
+ai_models,1AC - Arctic Securitization - Gemini.docx,Case_058,Kritik Aff,Critical epistemology,,,,0,40.0,65.0,0.0,60.0,70.0,5.0
+ai_models,1AC-Arctic Climate Refugees - Claude Research.docx,Case_060,Traditional Policy,Deontology/Rights-based,,,,0,20.0,25.0,15.0,20.0,65.0,5.0
+ai_models,1AC-Arctic Missile Defense Grok.docx,Case_063,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,43.0,70.0,5.0,65.0,40.0,35.0
+ai_models,1AC-Decolonizing Arctic Governance - Claude Research.docx,Case_065,Kritik Aff,Standpoint epistemology,,,,0,28.0,40.0,5.0,35.0,30.0,20.0
+ai_models,1AC Decolonizing Arctic Futures Claude Research.docx,Case_066,Kritik Aff,Standpoint epistemology,,,,0,28.0,45.0,0.0,40.0,55.0,10.0
+debaterhub_generator,1AC Arctic Topic - Biotech.docx,Case_004,Traditional Policy,Utilitarianism/Cost-benefit,,6.0,,0,52.0,45.0,60.0,35.0,85.0,35.0
+debaterhub_generator,1AC Renewable Energy.docx,Case_013,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,70.0,70.0,78.0,65.0,60.0,68.0
+debaterhub_generator,1AC Arctic Topic - Hermeneutic_Deconstructionist.docx,Case_015,Kritik Aff,Critical epistemology,,,,0,73.0,75.0,70.0,85.0,90.0,65.0
+debaterhub_generator,1AC Arctic Topic - Process_Philosophy_Pragmatist(1).docx,Case_017,Soft-Left,Critical epistemology,,,,0,52.0,45.0,70.0,35.0,80.0,30.0
+debaterhub_generator,1AC Arctic Topic - Traditional_Policy_9.docx,Case_020,Soft-Left,Deontology/Rights-based,,,,0,89.0,92.0,100.0,88.0,85.0,80.0
+debaterhub_generator,1AC Arctic Topic Seasonal Governance.docx,Case_023,Kritik Aff,Indigenous epistemologies,,,,0,75.0,70.0,80.0,65.0,95.0,65.0
+debaterhub_generator,1AC Arctic Topic - Traditional_Policy_13.docx,Case_026,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,71.0,75.0,80.0,65.0,65.0,70.0
+debaterhub_generator,1AC Arctic Topic - Post_Positivist_Institutionalist.docx,Case_029,Soft-Left,Critical epistemology,,,,0,,,,,,
+debaterhub_generator,1AC Arctic Topic - Indigenous_Systems_Critic.docx,Case_033,Kritik Aff,Critical epistemology,,7.0,,0,78.0,85.0,90.0,75.0,90.0,70.0
+debaterhub_generator,1AC Arctic Topic - Nuclear Power.docx,Case_035,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,43.0,55.0,30.0,40.0,70.0,25.0
+debaterhub_generator,1AC Arctic Topic - Traditional_Policy_12.docx,Case_037,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,88.0,92.0,94.0,90.0,75.0,89.0
+debaterhub_generator,1AC Arctic Topic - Minerals.docx,Case_038,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,74.0,75.0,85.0,70.0,70.0,70.0
+debaterhub_generator,1AC Arctic Topic - Feminism.docx,Case_041,Kritik Aff,Critical epistemology,,5.0,,0,84.25,78.0,92.0,85.0,95.0,70.0
+debaterhub_generator,1AC Arctic Topic Deep Arctic Ports.docx,Case_042,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,91.2,92.0,88.0,95.0,93.0,93.0
+debaterhub_generator,1AC Arctic Topic Navy Underwater Exploration.docx,Case_045,Traditional Policy,Utilitarianism/Cost-benefit,1.0,,,0,78.0,82.0,85.0,75.0,70.0,75.0
+debaterhub_generator,1AC Arctic Topic Indigineous Resurgent PRogram.docx,Case_048,Kritik Aff,Indigenous epistemologies,,,,0,78.0,65.0,85.0,80.0,90.0,70.0
+debaterhub_generator,1AC Arctic Topic - Infrastructure_.docx,Case_054,Traditional Policy,Utilitarianism/Cost-benefit,,7.0,,0,83.4,82.0,88.0,85.0,78.0,84.0
+debaterhub_generator,1AC Arctic Topic - Critical Realist.docx,Case_057,Kritik Aff,Critical epistemology,2.0,,,0,68.0,75.0,80.0,85.0,90.0,40.0
+debaterhub_generator,1AC Arctic Topic Marine Eco System Co-management.docx,Case_059,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,76.0,78.0,75.0,72.0,90.0,65.0
+debaterhub_generator,1AC Arctic Topic Arctic Science Research Co-Soverign.docx,Case_061,Traditional Policy,Utilitarianism/Cost-benefit,,,,0,68.0,72.0,55.0,70.0,65.0,73.0
+debaterhub_generator,1AC Arctic Topic - Feminist_Empiricist_Critic.docx,Case_062,Kritik Aff,Critical epistemology,,,,0,79.2,82.0,75.0,78.0,80.0,82.0
+debaterhub_generator,1AC Arctic Topic - Phenomenological_Performer.docx,Case_064,Kritik Aff,Indigenous epistemologies,,,,0,72.0,70.0,85.0,65.0,88.0,62.0

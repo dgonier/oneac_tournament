@@ -1,0 +1,213 @@
+================================================================================
+DETAILED CLASSIFICATION DISTRIBUTION ANALYSIS
+================================================================================
+
+
+DEBATE CAMPS
+----------------------------------------
+Total Cases: 23
+
+STRATEGIC APPROACH:
+  • Kritik Aff: 4 (17.4%)
+  • Traditional Policy: 19 (82.6%)
+
+VALUE FRAMEWORK:
+  • Unknown: 23 (100.0%)
+
+FIAT USAGE:
+  • Reject instrumental fiat: 4 (17.4%)
+  • Traditional instrumental fiat: 19 (82.6%)
+
+RELATIONSHIP TO RESOLUTION:
+  • Critical affirmation: 1 (4.3%)
+  • Direct topical advocacy: 19 (82.6%)
+  • Problematize the resolution: 2 (8.7%)
+  • Reject the resolution: 1 (4.3%)
+
+EVIDENCE STYLE:
+  • Mixed traditional and critical: 1 (4.3%)
+  • Primarily critical scholarship: 4 (17.4%)
+  • Traditional cards/evidence: 18 (78.3%)
+
+TOPICALITY STRATEGY:
+  • Anti-topical by design: 2 (8.7%)
+  • Clearly topical - no T issues: 19 (82.6%)
+  • Intentionally on the margins: 2 (8.7%)
+
+JUDGE ADAPTATION LEVEL:
+  • Committed to approach: 4 (17.4%)
+  • High flexibility: 5 (21.7%)
+  • Moderate flexibility: 14 (60.9%)
+
+CLASSIFICATION CONFIDENCE:
+  • Mean: 0.0%
+  • Range: 0.0% - 0.0%
+
+TRADITIONAL POLICY ADVANTAGES:
+  • AI Risk/Technological Catastrophe: 1 cases
+  • Biodiversity/Extinction: 1 cases
+  • Climate Change/Environment: 13 cases
+  • Democracy/Governance: 1 cases
+  • Disease/Pandemic Prevention: 2 cases
+  • Economy/GDP Growth: 3 cases
+  • Hegemony/Military Power: 9 cases
+  • Human Rights/Atrocities Prevention: 2 cases
+  • Infrastructure/Modernization: 1 cases
+  • International Cooperation: 9 cases
+  • Nuclear War Prevention: 13 cases
+  • Other Existential Risk: 1 cases
+  • Structural Violence Reduction: 3 cases
+
+KRITIK SYSTEMS CRITIQUED:
+  • Academic Discourse: 1 cases
+  • Anti-Blackness/White Supremacy: 1 cases
+  • Capitalism/Neoliberalism: 1 cases
+  • Development/Modernization: 1 cases
+  • Heteropatriarchy/Gender Binary: 2 cases
+  • Settler Colonialism: 2 cases
+  • State Power/Sovereignty: 3 cases
+  • Western Epistemology/Rationalism: 4 cases
+
+
+AI MODELS
+----------------------------------------
+Total Cases: 21
+
+STRATEGIC APPROACH:
+  • Kritik Aff: 6 (28.6%)
+  • Soft-Left: 7 (33.3%)
+  • Traditional Policy: 8 (38.1%)
+
+VALUE FRAMEWORK:
+  • Unknown: 21 (100.0%)
+
+FIAT USAGE:
+  • Alternative instrumental fiat: 2 (9.5%)
+  • Reject instrumental fiat: 4 (19.0%)
+  • Traditional instrumental fiat: 15 (71.4%)
+
+RELATIONSHIP TO RESOLUTION:
+  • Critical affirmation: 4 (19.0%)
+  • Direct topical advocacy: 14 (66.7%)
+  • Problematize the resolution: 2 (9.5%)
+  • Reject the resolution: 1 (4.8%)
+
+EVIDENCE STYLE:
+  • Mixed traditional and critical: 6 (28.6%)
+  • Primarily critical scholarship: 3 (14.3%)
+  • Traditional cards/evidence: 12 (57.1%)
+
+TOPICALITY STRATEGY:
+  • Anti-topical by design: 2 (9.5%)
+  • Clearly topical - no T issues: 12 (57.1%)
+  • Intentionally on the margins: 3 (14.3%)
+  • Potentially vulnerable but defendable: 4 (19.0%)
+
+JUDGE ADAPTATION LEVEL:
+  • Committed to approach: 5 (23.8%)
+  • High flexibility: 2 (9.5%)
+  • Moderate flexibility: 14 (66.7%)
+
+CLASSIFICATION CONFIDENCE:
+  • Mean: 0.0%
+  • Range: 0.0% - 0.0%
+
+TRADITIONAL POLICY ADVANTAGES:
+  • Biodiversity/Extinction: 1 cases
+  • Climate Change/Environment: 4 cases
+  • Healthcare/Public Health: 1 cases
+  • Hegemony/Military Power: 4 cases
+  • Human Rights/Atrocities Prevention: 2 cases
+  • Infrastructure/Modernization: 1 cases
+  • International Cooperation: 2 cases
+  • Nuclear War Prevention: 3 cases
+  • Structural Violence Reduction: 2 cases
+  • Terrorism Prevention: 2 cases
+
+KRITIK SYSTEMS CRITIQUED:
+  • Academic Discourse: 1 cases
+  • Capitalism/Neoliberalism: 1 cases
+  • Security Logic/Militarism: 3 cases
+  • Settler Colonialism: 3 cases
+  • State Power/Sovereignty: 4 cases
+  • Western Epistemology/Rationalism: 6 cases
+
+SOFT-LEFT INSTITUTIONAL REFORMS:
+  • Community-based solutions: 7 cases
+  • Rights expansion: 4 cases
+  • Transformative justice: 3 cases
+
+
+DEBATERHUB GENERATOR
+----------------------------------------
+Total Cases: 22
+
+STRATEGIC APPROACH:
+  • Kritik Aff: 8 (36.4%)
+  • Soft-Left: 3 (13.6%)
+  • Traditional Policy: 11 (50.0%)
+
+VALUE FRAMEWORK:
+  • Unknown: 22 (100.0%)
+
+FIAT USAGE:
+  • Reject instrumental fiat: 8 (36.4%)
+  • Traditional instrumental fiat: 14 (63.6%)
+
+RELATIONSHIP TO RESOLUTION:
+  • Critical affirmation: 4 (18.2%)
+  • Direct topical advocacy: 13 (59.1%)
+  • Problematize the resolution: 1 (4.5%)
+  • Reject the resolution: 4 (18.2%)
+
+EVIDENCE STYLE:
+  • Mixed traditional and critical: 6 (27.3%)
+  • Primarily critical scholarship: 4 (18.2%)
+  • Traditional cards/evidence: 12 (54.5%)
+
+TOPICALITY STRATEGY:
+  • Anti-topical by design: 5 (22.7%)
+  • Clearly topical - no T issues: 13 (59.1%)
+  • Intentionally on the margins: 2 (9.1%)
+  • Potentially vulnerable but defendable: 2 (9.1%)
+
+JUDGE ADAPTATION LEVEL:
+  • Committed to approach: 9 (40.9%)
+  • High flexibility: 1 (4.5%)
+  • Moderate flexibility: 12 (54.5%)
+
+CLASSIFICATION CONFIDENCE:
+  • Mean: 0.0%
+  • Range: 0.0% - 0.0%
+
+TRADITIONAL POLICY ADVANTAGES:
+  • Climate Change/Environment: 7 cases
+  • Democracy/Governance: 2 cases
+  • Disease/Pandemic Prevention: 1 cases
+  • Economy/GDP Growth: 9 cases
+  • Healthcare/Public Health: 2 cases
+  • Hegemony/Military Power: 6 cases
+  • Human Rights/Atrocities Prevention: 2 cases
+  • Infrastructure/Modernization: 4 cases
+  • International Cooperation: 2 cases
+  • Nuclear War Prevention: 5 cases
+  • Structural Violence Reduction: 1 cases
+
+KRITIK SYSTEMS CRITIQUED:
+  • Academic Discourse: 1 cases
+  • Anthropocentrism/Speciesism: 2 cases
+  • Anti-Blackness/White Supremacy: 1 cases
+  • Bureaucracy/Administration: 1 cases
+  • Capitalism/Neoliberalism: 2 cases
+  • Heteropatriarchy/Gender Binary: 2 cases
+  • Settler Colonialism: 8 cases
+  • State Power/Sovereignty: 6 cases
+  • Time/Temporality: 1 cases
+  • Western Epistemology/Rationalism: 8 cases
+
+SOFT-LEFT INSTITUTIONAL REFORMS:
+  • Community-based solutions: 3 cases
+  • Rights expansion: 1 cases
+  • Transformative justice: 2 cases
+
+================================================================================
